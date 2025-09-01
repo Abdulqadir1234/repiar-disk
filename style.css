@@ -1,0 +1,94 @@
+*{
+    box-sizing: border-box;
+    font-family: sans-serif;
+    margin: 0;
+}
+#btn{
+    color:white;
+    background-color:#006d75;
+    border-radius: 20px;
+}
+#btn:hover{
+    color:black;
+    background-color: white;
+
+}
+#login{
+    color: #006d75;
+}
+span{
+    color: #006d75;
+}
+.navbar .nav .nav-item .nav-link {
+     color: black;
+}
+
+#contianer2{
+    background-color: #006d75;
+    padding: 110px 150px;
+}
+#h2{
+    color: white;
+
+}
+#contianer p{
+    color: white;
+}
+#btn2{
+    color: white;
+    background-color: #006d75;
+    border: 1px solid white;
+    border-radius: 20px;
+}
+#btn2:hover{
+    color: #006d75;
+    background-color: white;
+    
+}
+#contianer3{
+    background-color: rgb(238, 224, 170);
+    padding:110px 100px ;
+}
+#container3 h2{
+    color: #006d75;
+}
+#contianer4{
+    margin-left:150px ;
+    margin-right:150px ;
+}
+#card{
+    box-shadow: 1px 5px 5px 1px rgba(0,0,0,0.3);
+}#card img{
+    width: 60px;
+
+}
+#contianer5{
+    margin-left:150px ;
+    margin-right:150px ;
+
+}
+#cont-extra{
+    background-color:bisque ;
+}
+#contianer6{
+    margin-left:150px ;
+    margin-right:150px ;
+    background-color: #006d75;
+    height: 124px;
+}
+#contianer7{
+    margin-left:150px ;
+    margin-right:150px ;
+}
+#list ul li{
+    list-style: none;
+    color: rgb(85, 81, 81);
+}
+#sfooter{
+    background-color: #006d75;
+    
+}
+#contianer8{
+    margin-left:150px ;
+    margin-right:150px ;
+}
